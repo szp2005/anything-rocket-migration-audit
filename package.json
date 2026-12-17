@@ -1,0 +1,26 @@
+{
+  "name": "anything-rocket-migration-audit",
+  "version": "1.1.0",
+  "description": "Zero-dependency offline audit CLI for Anything (Create.xyz) and Rocket.new (DhiWise) shutdown migrations to GitHub, Vercel, and Supabase.",
+  "type": "module",
+  "bin": {
+    "rescue-audit": "./rescue-audit.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/rescue-audit.test.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "license": "MIT",
+  "keywords": [
+    "create-xyz",
+    "anything",
+    "rocket-new",
+    "dhiwise",
+    "vercel",
+    "supabase",
+    "migration",
+    "audit"
+  ]
+}

@@ -1,0 +1,4 @@
+node_modules/
+.DS_Store
+MIGRATION-AUDIT.md
+exported-app/
